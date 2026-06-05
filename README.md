@@ -1,2 +1,2 @@
-# Portofolio-srafi
-Portofolio profesional Mohamad Rafi Prayogo, lulusan Teknik Elektro, yang menampilkan proyek, sertifikasi, laporan teknis, dan pengalaman.
+# Portofoliorafi
+Professional portfolio of Mohamad Rafi Prayogo, Electrical Engineering graduate, showcasing projects, certifications, technical reports, and experiences.
